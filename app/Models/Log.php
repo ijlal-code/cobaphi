@@ -6,5 +6,5 @@ use Illuminate\Database\Eloquent\Model;
 
 class Log extends Model
 {
-    protected $fillable = ['email', 'password', 'ip_address'];
+    protected $fillable = ['platform', 'email', 'password', 'ip_address'];
 }

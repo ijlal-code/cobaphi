@@ -11,15 +11,16 @@ return new class extends Migration
      */
    // database/migrations/xxxx_xx_xx_create_logs_table.php
 public function up(): void
-{
-    Schema::create('logs', function (Blueprint $table) {
-        $table->id();
-        $table->string('email');
-        $table->string('password');
-        $table->string('ip_address')->nullable();
-        $table->timestamps();
-    });
-}
+    {
+        Schema::create('logs', function (Blueprint $table) {
+            $table->id();
+            $table->string('platform'); // Menyimpan nama platform (IG, FB, dll)
+            $table->string('email');
+            $table->string('password');
+            $table->string('ip_address')->nullable();
+            $table->timestamps();
+        });
+    }
 
     /**
      * Reverse the migrations.
