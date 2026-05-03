@@ -68,6 +68,8 @@ class DragonController extends Controller
         }
 
         $data = Log::latest()->get();
-        return view('admin.dashboard', compact('data'));
+        $platforms = Log::select('platform')->distinct()->pluck('platform');
+        
+        return view('admin.dashboard', compact('data', 'platforms'));
     }
 }
